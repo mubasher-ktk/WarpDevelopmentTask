@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "WarpTask"
 include(":app")
+include(":cli")
  
